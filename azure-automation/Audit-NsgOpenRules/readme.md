@@ -130,7 +130,4 @@ Em uma conta de estudo, crie um NSG de teste com uma regra liberando a porta 338
  
 Distribuído sob a licença MIT. Sinta-se à vontade para usar e adaptar.
  
-## 👤 Autor
- 
-Feito por **Seu Nome** · [LinkedIn](https://linkedin.com/in/seu-usuario) · [GitHub](https://github.com/seu-usuario)
  
